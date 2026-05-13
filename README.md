@@ -1,3 +1,14 @@
+---
+title: 影音轉文字工具
+emoji: 🎬
+colorFrom: blue
+colorTo: purple
+sdk: gradio
+sdk_version: "5.29.0"
+app_file: app.py
+pinned: false
+---
+
 # video-to-text 影片/音檔轉文字稿工具
 
 將螢幕錄影或純音檔轉成文字稿，支援說話者辨識，輸出可直接匯入 Google NotebookLM。
